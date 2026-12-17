@@ -1,0 +1,16 @@
+from pydantic import BaseModel
+
+#Input Schema.
+class BlogCreate(BaseModel):
+    title: str
+    content: str
+
+#Output Schema.
+class BlogRespones(BaseModel):
+    id: int
+    title: str
+    content: str
+
+    class Config:
+        fron_attributes = True
+    
